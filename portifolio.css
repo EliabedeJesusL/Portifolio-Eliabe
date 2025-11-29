@@ -1,0 +1,367 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Variáveis de tema */
+:root{
+  --bg: #E1D7C6;
+  --primary: #295F98;
+  --text: #0A0A0A;
+  --card: #FFFFFF;
+  --muted: #EAE4DD;
+  --shadow: rgba(41,95,152,0.15);
+}
+
+/* Reset */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:var(--text);background:var(--bg);}
+
+/* Caixa Principal */
+.caixa-principal{
+  min-height:100vh;
+  width:100%;
+  background-color: var(--bg);
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Navegação */
+nav{
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:16px 30px;
+  background: rgba(225, 215, 198, 0.75);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(41,95,152,0.08);
+}
+
+.portfolio{
+  color:var(--primary);
+  font-size: 42px;
+  font-weight: 600;
+  letter-spacing: .3px;
+}
+
+.portfolio span{ color:#000; }
+
+ul{ list-style:none; display:flex; gap:28px; align-items:center; }
+
+.link-menu{
+  position: relative;
+  text-decoration:none;
+  color:var(--primary);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: .2px;
+  transition: color .2s ease, opacity .2s ease;
+  padding: 4px 2px;
+}
+.link-menu::after{
+  content:"";
+  position:absolute;
+  left:0; bottom:-2px;
+  width:0; height:2px;
+  background:var(--primary);
+  transition: width .25s ease;
+}
+.link-menu:hover{ color:#1f4c79; }
+.link-menu:hover::after{ width:100%; }
+
+/* Nome e Social */
+.meu-nome{
+  position:absolute;
+  top: 50%;
+  left: 7%;
+  transform: translateY(-50%);
+  max-width: 90%;
+}
+
+.meu-nome h1{
+  color:var(--primary);
+  font-size: clamp(56px, 8vw, 100px);
+  line-height: 0.95;
+  font-weight: 700;
+}
+
+.meu-nome h1 span{ color:#000; }
+
+.meu-nome h3{
+  color:#000;
+  font-size: clamp(22px, 3vw, 36px);
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+/* Ícones sociais — REVERTIDOS AO ESTILO ANTIGO */
+.social {
+  display: flex;
+  gap: 20px;
+}
+.social img {
+  height: 24px;
+  border-radius: 50%;
+}
+.social a {
+  transform: scale(2.0);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  width: 50px;
+  cursor: pointer;
+}
+.social a:hover {
+  transform: scale(2.3);
+  transition: 0.5s;
+}
+
+/* Seção Sobre */
+#sobre{ background-color: var(--bg); }
+
+.sobremim{ padding: 80px 8%; max-width: 1200px; margin: 0 auto; }
+
+.sobremim h2{
+  display:flex; justify-content:center;
+  color:var(--primary);
+  font-size: clamp(36px, 6vw, 64px);
+  margin-bottom: 10px;
+}
+
+.sobremim h3{
+  color:var(--primary);
+  text-align:center;
+  font-size: clamp(28px, 4vw, 40px);
+  margin-top: 24px;
+}
+
+.sobremim p{
+  color:#000;
+  font-size: clamp(16px, 2.4vw, 22px);
+  margin: 20px 0 40px 0;
+  text-align:center;
+}
+
+.tecnologias{
+  display:flex;
+  justify-content:center;
+  gap: 28px;
+  flex-wrap: wrap;
+  padding-top: 10px;
+}
+.tecnologias img{
+  height:80px; width:80px;
+  filter: drop-shadow(0 4px 10px rgba(0,0,0,0.06));
+}
+
+/* Seção Projetos */
+.projetos{
+  background-color: var(--bg);
+  padding: 50px 20px 100px 20px;
+}
+.projetos h2{
+  color:var(--primary);
+  font-size: clamp(36px, 6vw, 64px);
+  text-align:center;
+}
+
+.card-projetos{
+  display:flex;
+  justify-content:center;
+  margin-top: 70px;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.card{
+  background-color: var(--card);
+  height: 380px;
+  width: 335px;
+  border-radius: 20px;
+  padding: 22px 28px;
+  text-align:center;
+  box-shadow: 0 10px 28px var(--shadow);
+  border: 1px solid rgba(41,95,152,0.12);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(41,95,152,0.22);
+}
+.card img{
+  height: 110px; width: 100%;
+  object-fit: contain;
+}
+.card h5{
+  color: var(--primary);
+  font-size: 26px;
+  margin-top: 10px;
+}
+.card p{
+  color:#000;
+  font-size: 16px;
+  margin: 14px 0 26px 0;
+  line-height: 1.4;
+}
+.card a{
+  background-color: var(--primary);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease, transform .15s ease, box-shadow .15s ease;
+  text-decoration: none;
+  box-shadow: 0 6px 0 rgba(41,95,152,0.35);
+  display: inline-block;
+}
+.card a:hover{
+  background-color: #1f4c79;
+  transform: translateY(-1px);
+}
+
+/* Botão flutuante: Voltar ao topo */
+#scrollButton{
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: var(--primary);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 14px 28px rgba(41,95,152,0.28);
+  transition: opacity .25s ease, transform .25s ease, box-shadow .2s ease, background .2s ease;
+  opacity: 0;
+  transform: translateY(10px) scale(.92);
+  pointer-events: none;
+  z-index: 30;
+}
+#scrollButton.show{
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+#scrollButton:hover{ background: #1f4c79; box-shadow: 0 18px 32px rgba(41,95,152,0.34); }
+#scrollButton svg{ display:block }
+
+/* CONTATO */
+.contato{
+  background-color: var(--bg);
+  padding: 90px 20px 110px;
+}
+.contato-wrapper{
+  max-width: 1150px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: center;
+  gap: 48px;
+}
+
+/* Ilustração */
+.contato-illustration{ display:flex; justify-content:center; }
+.contato-illustration .circle{
+  width: 260px; height: 260px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 30% 30%, #FFFFFF 0%, var(--muted) 60%, var(--bg) 100%);
+  border: 2px solid rgba(41,95,152,0.25);
+  display:flex; align-items:center; justify-content:center;
+  box-shadow: 0 12px 30px var(--shadow);
+}
+.contato-illustration img{
+  width: 70%; height: 70%;
+  object-fit: contain;
+  animation: flutuar 6s ease-in-out infinite;
+}
+@keyframes flutuar{ 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+
+/* Card de contato */
+.contato-card{
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 6px 24px var(--shadow);
+  border: 1px solid rgba(41,95,152,0.15);
+}
+.contato-card h2{
+  color: var(--primary);
+  font-size: clamp(28px, 4.5vw, 40px);
+  margin-bottom: 6px;
+}
+.contato-card p.desc{
+  color: #000;
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+/* Linha de e-mail + copiar */
+.contato-email{
+  display:flex; gap:10px; margin-bottom:18px;
+}
+.contato-email input{
+  flex:1;
+  background: #F6F3EE;
+  border: 2px solid rgba(41,95,152,0.25);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 16px;
+  color: #000;
+}
+
+/* Form */
+#formContato .grid{
+  display:grid; grid-template-columns: 1fr 1fr; gap:12px;
+}
+#formContato input[type="text"],
+#formContato input[type="email"],
+#formContato textarea{
+  width:100%;
+  background:#FFFFFF;
+  border:2px solid rgba(41,95,152,0.25);
+  border-radius:12px;
+  padding:12px 14px;
+  font-size:16px;
+  color:#000;
+}
+#formContato textarea{ resize:vertical; min-height:120px; }
+#formContato input:focus,
+#formContato textarea:focus{
+  outline:2px solid var(--primary);
+  outline-offset:2px;
+  border-color: var(--primary);
+}
+
+/* Botões */
+.contato .btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  background: var(--primary); color:#fff;
+  border:none; border-radius:12px;
+  padding:12px 18px; font-size:16px; cursor:pointer; text-decoration:none;
+  transition: transform .15s ease, box-shadow .15s ease, background .2s ease;
+  box-shadow: 0 6px 0 rgba(41,95,152,0.4);
+}
+.contato .btn:hover{ transform: translateY(-2px); }
+.contato .btn:active{ transform: translateY(0); box-shadow: 0 2px 0 rgba(41,95,152,0.4); }
+.contato .btn.secundario{
+  background: transparent; color: var(--primary);
+  border: 2px solid var(--primary); box-shadow:none;
+}
+.contato .btn.secundario:hover{ background: rgba(41,95,152,0.08); }
+
+#formContato .actions{ display:flex; gap:12px; margin-top:12px; }
+#statusMsg{ font-size:14px; margin-top:8px; color:var(--primary); }
+
+/* Responsivo */
+@media (max-width: 900px){
+  .contato-wrapper{ grid-template-columns: 1fr; }
+  #formContato .grid{ grid-template-columns: 1fr; }
+  .contato-illustration .circle{ width: 200px; height: 200px; }
+  nav{ padding: 12px 20px; }
+  ul{ gap: 18px; }
+  .link-menu{ font-size: 18px; }
+}

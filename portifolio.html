@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+    <meta name="theme-color" content="#295F98">
+    <link rel="stylesheet" href="portifolio.css">
+    <link rel="icon" href="/imagens_portifolio/imagem_favicon.png" type="image/png">
+</head>
+<body>
+    
+    <div class="caixa-principal" id="home">
+        <nav>
+            <h2 class="portfolio">Portfó<span>lio</span></h2>
+            <ul>
+                <li><a class="link-menu" href="#home">Home</a></li>
+                <li><a class="link-menu" href="#sobre">Sobre</a></li>
+                <li><a class="link-menu" href="#projetos-id">Projetos</a></li>
+                <li><a class="link-menu" href="#fale-comigo">Fale comigo</a></li>
+            </ul>
+        </nav>
+
+        <div class="meu-nome">
+            <h1>Eliabe <span>De Jesus</span></h1>
+            <h3>Programador Front & Back-End</h3>
+            <div class="social">
+                <a href="https://www.linkedin.com/in/eliabe-de-jesus/" target="_blank" rel="noopener">
+                    <img src="./imagens_portifolio/linkedin.png" alt="LinkedIn">
+                </a>
+    
+                <a href="https://github.com/EliabedeJesusL" target="_blank" rel="noopener">
+                    <img src="./imagens_portifolio/github.png" alt="GitHub">
+                </a>
+
+                <a href="https://docs.google.com/document/d/10C-rsKyfbFZIHAYxRg1GHDuMGA6FgvEUW3wo94Awi-w/edit?usp=sharing" target="_blank" rel="noopener">
+                    <img src="./imagens_portifolio/icone-marrom-curriculo-removebg-preview.png" alt="Currículo">
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <section id="sobre">
+        <div class="sobremim">
+            <h2>Sobre mim</h2>
+            <p>Programador Front & Back-End, atualmente estudante no Instituto Federal do E.S - IFES (TI).
+               Buscando aprimoramento técnico e desenvolvimento profissional.</p>
+
+            <h3>Minhas Tecnologias</h3>
+            <div class="tecnologias">
+                <img src="./imagens_portifolio/java-removebg-preview.png" alt="Java">
+                <img src="./imagens_portifolio/python-removebg-preview.png" alt="Python">
+                <img src="./imagens_portifolio/javascript-removebg-preview.png" alt="JavaScript">
+                <img src="./imagens_portifolio/html5-removebg-preview.png" alt="HTML5">
+                <img src="./imagens_portifolio/css-removebg-preview.png" alt="CSS3">
+                <img src="./imagens_portifolio/sql-removebg-preview.png" alt="SQL">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Botão flutuante de voltar ao topo -->
+    <a id="scrollButton" href="#home" aria-label="Voltar ao topo" role="button">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 19V5M12 5l-6 6M12 5l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </a>
+
+    <div class="projetos" id="projetos-id">
+        <h2>Principais Projetos</h2>
+
+        <div class="card-projetos">
+            <!-- AdoPet -->
+            <div class="card">
+                <img src="./img/adopet.png" alt="AdoPet">
+                <h5>AdoPet</h5>
+                <p>App web de adoção de pets, responsivo, com navegação simples e foco em usabilidade.</p>
+                <a href="https://adopetpi.netlify.app/" target="_blank" rel="noopener">Ver Projeto</a>
+            </div>
+
+            <!-- Snake Game -->
+            <div class="card">
+                <img src="./img/snake.png" alt="Snake Game">
+                <h5>Snake Game</h5>
+                <p>Clássico Snake com placar, colisão e dificuldade progressiva.</p>
+                <a href="https://github.com/EliabedeJesusL/Snake_Game" target="_blank" rel="noopener">Ver Projeto</a>
+            </div>
+
+            <!-- Projeto LEDS -->
+            <div class="card">
+                <img src="./img/leds.png" alt="Projeto LEDS">
+                <h5>Projeto LEDS</h5>
+                <p>Consultas de concursos: por CPF (perfil do candidato) e por Código do Concurso.</p>
+                <a href="https://github.com/EliabedeJesusL/Projeto-LEDS" target="_blank" rel="noopener">Ver Projeto</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTATO -->
+    <footer id="fale-comigo" class="contato">
+        <div class="contato-wrapper">
+            <!-- Ilustração -->
+            <div class="contato-illustration">
+                <div class="circle">
+                    <img src="./imagens_portifolio/caixa_postal.png" alt="Caixa postal">
+                </div>
+            </div>
+
+            <!-- Card de contato -->
+            <div class="contato-card">
+                <h2>Fale comigo</h2>
+                <p class="desc">Curtiu meu trabalho? Me manda uma mensagem ou copie meu e-mail.</p>
+
+                <div class="contato-email">
+                    <input id="emailDestino" type="text" value="eliabeloureiro07@gmail.com" readonly aria-label="E-mail para contato">
+                    <button id="copiarEmail" class="btn" type="button">Copiar e-mail</button>
+                </div>
+
+                <!-- Form (abre o app de e-mail com os campos preenchidos) -->
+                <form id="formContato" novalidate>
+                    <div class="grid">
+                        <input type="text" id="nome" placeholder="Seu nome" required>
+                        <input type="email" id="email" placeholder="Seu e-mail" required>
+                    </div>
+                    <input type="text" id="assunto" placeholder="Assunto" required>
+                    <textarea id="mensagem" rows="5" placeholder="Sua mensagem" required></textarea>
+
+                    <div class="actions">
+                        <button type="submit" class="btn primario">Enviar</button>
+                        <a href="https://www.linkedin.com/in/eliabe-de-jesus/" target="_blank" class="btn secundario" rel="noopener">LinkedIn</a>
+                    </div>
+                    <p id="statusMsg" class="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+    <script src="portifolio.js"></script>
+</body>
+</html>
